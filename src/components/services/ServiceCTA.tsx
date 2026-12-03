@@ -5,6 +5,7 @@ import {
   LuCalendarCheck as CalendarCheck,
   LuArrowRight as ArrowRight,
 } from "react-icons/lu";
+import { FaWhatsapp } from "react-icons/fa6";
 import { hospitalInfo } from "@/data/hospital";
 
 interface ServiceCTAProps {
@@ -28,23 +29,23 @@ export function ServiceCTA({
         sizes="100vw"
         className="object-cover object-[center_25%]"
       />
-      {/* Solid dark navy overlay for high-contrast readability (no gradient) */}
+      {/* Light subtle tint for white text readability without hiding the photo */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[#12304A]/45"
+        className="absolute inset-0 bg-[#12304A]/30"
       />
 
       <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-        <span className="inline-block rounded-full border border-white/25 bg-white/15 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-xs">
+        <span className="inline-block rounded-full border border-white/40 bg-white/15 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-xs">
           Patient Assistance
         </span>
         <h2
           id="service-cta-heading"
-          className="text-section-fluid mt-3 font-[family-name:var(--font-poppins)] font-bold tracking-tight text-white"
+          className="text-section-fluid mt-3 font-[family-name:var(--font-poppins)] font-bold tracking-tight text-white drop-shadow-sm"
         >
           Need More Information About Our Healthcare Services?
         </h2>
-        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-[#E8F4FD] sm:text-base">
+        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white drop-shadow-xs sm:text-base">
           Contact Sharma Children And Maternity Hospital for service-related
           enquiries and appointment assistance.
         </p>
@@ -64,6 +65,25 @@ export function ServiceCTA({
             <CalendarCheck className="h-4 w-4" aria-hidden="true" />
             <span>Book an Appointment</span>
           </Link>
+          {hospitalInfo.whatsapp.enabled && hospitalInfo.whatsapp.href ? (
+            <a
+              href={hospitalInfo.whatsapp.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1ebe5d]"
+            >
+              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <span>WhatsApp</span>
+            </a>
+          ) : (
+            <Link
+              href="/contact#appointment-form"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1ebe5d]"
+            >
+              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <span>WhatsApp</span>
+            </Link>
+          )}
           <Link
             href="/services"
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/40 bg-white/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white/25"

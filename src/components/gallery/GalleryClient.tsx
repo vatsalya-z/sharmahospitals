@@ -7,33 +7,18 @@ import {
   LuChevronLeft as ChevronLeft,
   LuChevronRight as ChevronRight,
 } from "react-icons/lu";
-import type { GalleryCategory, GalleryItem } from "@/types";
+import type { GalleryItem } from "@/types";
 import { GallerySlotCard } from "@/components/common/GallerySlotCard";
-
-const CATEGORIES: GalleryCategory[] = [
-  "All Photos",
-  "Hospital Exterior",
-  "Hospital Interior",
-  "Facilities",
-  "Medical Environment",
-];
 
 interface GalleryClientProps {
   items: GalleryItem[];
 }
 
 export function GalleryClient({ items }: GalleryClientProps) {
-  const [selectedCategory, setSelectedCategory] =
-    useState<GalleryCategory>("All Photos");
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const touchStartX = useRef<number | null>(null);
 
-  const filteredItems =
-    selectedCategory === "All Photos"
-      ? items
-      : items.filter((item) => item.category === selectedCategory);
-
-  const activeItemsWithImages = filteredItems.filter((item) => item.src !== null);
+  const activeItemsWithImages = items.filter((item) => item.src !== null);
   const currentLightboxItem =
     activeIndex !== null ? activeItemsWithImages[activeIndex] : null;
 
@@ -74,39 +59,9 @@ export function GalleryClient({ items }: GalleryClientProps) {
 
   return (
     <div>
-      {/* Category Filter Pills */}
-      <div
-        role="tablist"
-        aria-label="Filter gallery photos by category"
-        className="mb-8 flex flex-wrap items-center justify-center gap-2"
-      >
-        {CATEGORIES.map((category) => {
-          const isSelected = selectedCategory === category;
-          return (
-            <button
-              key={category}
-              type="button"
-              role="tab"
-              aria-selected={isSelected}
-              onClick={() => {
-                setSelectedCategory(category);
-                setActiveIndex(null);
-              }}
-              className={`min-h-10 rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
-                isSelected
-                  ? "bg-[#0A6EBD] text-white shadow-sm"
-                  : "border border-[#E3EDF5] bg-white text-[#12304A] hover:bg-[#E8F4FD]"
-              }`}
-            >
-              {category}
-            </button>
-          );
-        })}
-      </div>
-
       {/* Responsive Grid */}
       <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 lg:gap-6">
-        {filteredItems.map((item) => (
+        {items.map((item) => (
           <GallerySlotCard
             key={item.id}
             item={item}
@@ -167,7 +122,8 @@ export function GalleryClient({ items }: GalleryClientProps) {
                 src={currentLightboxItem.src}
                 alt={currentLightboxItem.alt}
                 fill
-                sizes="100vw"
+                quality={95}
+                sizes="(max-width: 1024px) 100vw, 896px"
                 className="object-contain"
               />
             </div>

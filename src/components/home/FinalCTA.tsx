@@ -5,6 +5,7 @@ import {
   LuMapPin as MapPin,
   LuCalendarCheck as CalendarCheck,
 } from "react-icons/lu";
+import { FaWhatsapp } from "react-icons/fa6";
 import { hospitalInfo } from "@/data/hospital";
 
 interface FinalCTAProps {
@@ -25,17 +26,17 @@ export function FinalCTA({
         sizes="100vw"
         className="object-cover object-[center_25%]"
       />
-      {/* Solid dark navy overlay for high-contrast readability (no gradient) */}
+      {/* Light subtle tint for white text readability without hiding the photo */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-[#12304A]/75"
+        className="absolute inset-0 bg-[#12304A]/30"
       />
 
       <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-        <h2 className="font-[family-name:var(--font-poppins)] text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
+        <h2 className="font-[family-name:var(--font-poppins)] text-2xl font-bold tracking-tight text-white drop-shadow-sm sm:text-3xl lg:text-4xl">
           {title}
         </h2>
-        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-[#E8F4FD] sm:text-base">
+        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white drop-shadow-xs sm:text-base">
           {subtitle}
         </p>
 
@@ -63,6 +64,25 @@ export function FinalCTA({
             <CalendarCheck className="h-4 w-4" aria-hidden="true" />
             <span>Book an Appointment</span>
           </Link>
+          {hospitalInfo.whatsapp.enabled && hospitalInfo.whatsapp.href ? (
+            <a
+              href={hospitalInfo.whatsapp.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1ebe5d] active:scale-[0.99] sm:px-6"
+            >
+              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <span>WhatsApp</span>
+            </a>
+          ) : (
+            <Link
+              href="/contact#appointment-form"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1ebe5d] active:scale-[0.99] sm:px-6"
+            >
+              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <span>WhatsApp</span>
+            </Link>
+          )}
         </div>
       </div>
     </section>

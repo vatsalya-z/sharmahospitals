@@ -5,6 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { StickyBottomBar } from "@/components/layout/StickyBottomBar";
+import { DesktopFloatingWidget } from "@/components/layout/DesktopFloatingWidget";
 import { ScrollUI } from "@/components/common/ScrollUI";
 import { hospitalInfo } from "@/data/hospital";
 import { getHospitalJsonLd, getWebsiteJsonLd } from "@/lib/seo";
@@ -84,6 +85,7 @@ export default function RootLayout({
 
         <Footer />
         <StickyBottomBar />
+        <DesktopFloatingWidget />
         <ScrollUI />
 
         <script

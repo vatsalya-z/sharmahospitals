@@ -28,6 +28,7 @@ import { hospitalInfo } from "@/data/hospital";
 
 interface ContactFormProps {
   defaultEnquiryType?: string;
+  compact?: boolean;
 }
 
 function buildWhatsAppMessage(data: ContactFormValues): string {
@@ -44,7 +45,10 @@ function buildWhatsAppMessage(data: ContactFormValues): string {
   return lines.join("\n");
 }
 
-export function ContactForm({ defaultEnquiryType }: ContactFormProps) {
+export function ContactForm({
+  defaultEnquiryType,
+  compact = false,
+}: ContactFormProps) {
   const [serverStatus, setServerStatus] = useState<{
     type: "success" | "error";
     message: string;
@@ -126,7 +130,7 @@ export function ContactForm({ defaultEnquiryType }: ContactFormProps) {
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="space-y-5"
+      className={compact ? "space-y-3.5" : "space-y-5"}
       aria-label="Appointment and hospital enquiry form"
     >
       {/* Honeypot field for spam protection */}
@@ -303,12 +307,14 @@ export function ContactForm({ defaultEnquiryType }: ContactFormProps) {
           />
           <textarea
             id="message"
-            rows={4}
+            rows={compact ? 2 : 4}
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "message-error" : undefined}
             placeholder="Briefly share your consultation request or question..."
             {...register("message")}
             className={`form-input form-textarea form-input--with-icon ${
+              compact ? "!min-h-[84px]" : ""
+            } ${
               !errors.message && dirtyFields.message ? "form-input--valid" : ""
             }`}
           />

@@ -2,7 +2,6 @@ import Image from "next/image";
 import {
   LuBuilding2 as Building2,
   LuCamera as Camera,
-  LuExpand as Expand,
 } from "react-icons/lu";
 import type { GalleryItem } from "@/types";
 
@@ -13,30 +12,33 @@ interface GallerySlotCardProps {
 
 export function GallerySlotCard({ item, onSelect }: GallerySlotCardProps) {
   return (
-    <div className="card-interactive group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#E3EDF5] bg-white shadow-sm">
+    <div
+      onClick={onSelect}
+      role={onSelect ? "button" : undefined}
+      tabIndex={onSelect ? 0 : undefined}
+      onKeyDown={
+        onSelect
+          ? (e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                onSelect();
+              }
+            }
+          : undefined
+      }
+      aria-label={onSelect ? `View ${item.title} in full screen` : undefined}
+      className="card-interactive group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#E3EDF5] bg-white shadow-sm"
+    >
       <div className="card-img-wrap relative aspect-[4/3] w-full bg-[#E8F4FD]">
         {item.src ? (
-          <>
-            <Image
-              src={item.src}
-              alt={item.alt}
-              fill
-              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              className="object-cover"
-            />
-            {onSelect && (
-              <button
-                type="button"
-                onClick={onSelect}
-                aria-label={`View ${item.title} in full screen`}
-                className="absolute inset-0 flex items-center justify-center bg-[#12304A]/0 transition-colors group-hover:bg-[#12304A]/30"
-              >
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-[#0A6EBD] opacity-0 shadow-md transition-opacity group-hover:opacity-100">
-                  <Expand className="h-5 w-5" aria-hidden="true" />
-                </span>
-              </button>
-            )}
-          </>
+          <Image
+            src={item.src}
+            alt={item.alt}
+            fill
+            quality={95}
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-cover object-[center_20%]"
+          />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#E8F4FD] to-[#F7FAFD] p-3 text-center sm:p-6">
             <span className="mb-2 flex h-10 w-10 items-center justify-center rounded-2xl bg-white text-[#0A6EBD] shadow-xs sm:mb-3 sm:h-12 sm:w-12">

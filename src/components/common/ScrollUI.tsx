@@ -50,12 +50,12 @@ export function ScrollUI() {
         />
       </div>
 
-      {/* Back to Top Floating Button (above mobile sticky bar) */}
+      {/* Back to Top Floating Button (above mobile sticky bar / desktop floating widget) */}
       <button
         type="button"
         onClick={scrollToTop}
         aria-label="Back to top"
-        className={`fixed bottom-20 right-4 z-30 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-[#0A6EBD] text-white shadow-lg transition-all duration-300 hover:bg-[#085A9C] md:bottom-6 md:right-6 ${
+        className={`fixed bottom-20 right-4 z-30 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-[#12304A] text-white shadow-lg transition-all duration-300 hover:bg-[#0A6EBD] lg:bottom-38 lg:right-6 ${
           showBackToTop
             ? "pointer-events-auto translate-y-0 opacity-100"
             : "pointer-events-none translate-y-3 opacity-0"
