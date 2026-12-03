@@ -126,7 +126,9 @@ export function MobileNavigation({ isOpen, onClose }: MobileNavigationProps) {
               aria-label="Mobile navigation links"
               className="flex-1 space-y-1.5 overflow-y-auto px-3.5 py-4"
             >
-              {navLinks.map((item) => {
+              {navLinks
+                .filter((item) => item.href !== "/gallery")
+                .map((item) => {
                 const active =
                   item.href === "/"
                     ? pathname === "/"

@@ -19,7 +19,7 @@ export function buildPageMetadata({
   keywords = [],
   type = "website",
   publishedTime,
-  image = "/images/hospital/hero-maternity-childcare.jpg",
+  image = "/images/gallery/hospital-main-exterior-signboard.png",
 }: PageMetadataOptions): Metadata {
   const canonicalUrl = `${hospitalInfo.siteUrl}${path}`;
   const defaultKeywords = [

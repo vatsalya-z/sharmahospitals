@@ -14,8 +14,8 @@ interface ServiceCTAProps {
 }
 
 export function ServiceCTA({
-  image = "/images/hospital/cta-family-care.jpg",
-  imageAlt = "Indian family in a calm healthcare consultation lounge",
+  image = "/images/hospital/cta-maternity-pediatric-services.jpg",
+  imageAlt = "Doctor caring for a mother and newborn baby at Sharma Children And Maternity Hospital",
 }: ServiceCTAProps) {
   return (
     <section
@@ -50,46 +50,46 @@ export function ServiceCTA({
           enquiries and appointment assistance.
         </p>
 
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <div className="mx-auto mt-8 grid max-w-4xl grid-cols-2 gap-3 lg:grid-cols-4">
           <a
             href={hospitalInfo.phone.href}
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-semibold text-[#0A6EBD] shadow-sm transition-colors hover:bg-[#E8F4FD]"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-white px-4 py-3 text-sm font-semibold text-[#0A6EBD] shadow-sm transition-colors hover:bg-[#E8F4FD]"
           >
-            <Phone className="h-4 w-4" aria-hidden="true" />
+            <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Call Now</span>
           </a>
           <Link
             href="/contact#appointment-form"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#0A6EBD] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#085A9C]"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-[#0A6EBD] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#085A9C]"
           >
-            <CalendarCheck className="h-4 w-4" aria-hidden="true" />
-            <span>Book an Appointment</span>
+            <CalendarCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>Book Appointment</span>
           </Link>
           {hospitalInfo.whatsapp.enabled && hospitalInfo.whatsapp.href ? (
             <a
               href={hospitalInfo.whatsapp.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1ebe5d]"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1ebe5d]"
             >
-              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <FaWhatsapp className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>WhatsApp</span>
             </a>
           ) : (
             <Link
               href="/contact#appointment-form"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1ebe5d]"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1ebe5d]"
             >
-              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <FaWhatsapp className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>WhatsApp</span>
             </Link>
           )}
           <Link
             href="/services"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/40 bg-white/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white/25"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/40 bg-white/15 px-4 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white/25"
           >
-            <span>Explore Other Services</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <span>Explore Services</span>
+            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </Link>
         </div>
       </div>

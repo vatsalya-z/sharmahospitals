@@ -6,8 +6,16 @@ import { galleryItems } from "@/data/gallery";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { GallerySlotCard } from "@/components/common/GallerySlotCard";
 
+const PREVIEW_IDS = [
+  "hospital-exterior-entrance",
+  "maternity-ward-beds",
+  "family-pediatric-corridor",
+];
+
 export function GalleryPreview() {
-  const previewItems = galleryItems.slice(0, 3);
+  const previewItems = PREVIEW_IDS.map((id) =>
+    galleryItems.find((item) => item.id === id)
+  ).filter((item): item is (typeof galleryItems)[number] => Boolean(item));
 
   return (
     <section

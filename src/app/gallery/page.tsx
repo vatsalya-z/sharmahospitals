@@ -37,8 +37,8 @@ export default function GalleryPage() {
         title="A Glimpse Into Our Hospital"
         description="Explore photographs showcasing Sharma Children And Maternity Hospital and its environment."
         breadcrumb={[{ name: "Gallery", path: "/gallery" }]}
-        image="/images/hospital/hero-maternity-childcare.jpg"
-        imageAlt="Clean, patient-friendly maternity and child healthcare environment in Amravati"
+        image="/images/hospital/hero-gallery-hospital.jpg"
+        imageAlt="Bright, patient-friendly waiting lounge and interior of Sharma Children And Maternity Hospital in Amravati"
         primaryButtonText="Google Business Profile"
         primaryButtonLink={hospitalInfo.maps.googleBusinessProfileUrl}
         secondaryButtonText="Book an Appointment"

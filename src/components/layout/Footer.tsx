@@ -94,7 +94,7 @@ export function Footer() {
             <h2 className="font-[family-name:var(--font-poppins)] text-sm font-semibold uppercase tracking-wider text-white">
               Medical Specialties
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#E8F4FD]/85">
+            <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-[#E8F4FD]/85 sm:grid-cols-1">
               {hospitalInfo.specialties.map((specialty) => (
                 <li key={specialty}>
                   <Link href="/#services" className="transition-colors hover:text-white">
@@ -161,6 +161,20 @@ export function Footer() {
               Contact Desk
             </Link>
           </div>
+        </div>
+
+        <div className="mt-6 border-t border-white/10 pt-5 text-center text-xs text-[#E8F4FD]/75">
+          <p>
+            Design And Developed By -{" "}
+            <a
+              href="https://www.zoomdigital.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white transition-colors hover:text-[#E8F4FD] hover:underline"
+            >
+              Zoom Digital
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -1,13 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Image from "next/image";
-import Link from "next/link";
-import {
-  LuSearch as Search,
-  LuClock as Clock,
-  LuArrowRight as ArrowRight,
-} from "react-icons/lu";
+import { LuSearch as Search } from "react-icons/lu";
 import type { BlogCategory, BlogPost } from "@/types";
 import { BLOG_CATEGORIES } from "@/data/blogs";
 import { BlogCard } from "@/components/common/BlogCard";
@@ -24,11 +18,6 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
   >("All");
   const [searchQuery, setSearchQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(ITEMS_PER_PAGE);
-
-  const featuredPost = useMemo(
-    () => posts.find((p) => p.featured) ?? posts[0],
-    [posts]
-  );
 
   const filteredPosts = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
@@ -49,62 +38,6 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
 
   return (
     <div className="space-y-12">
-      {/* Featured Blog Card */}
-      {featuredPost && selectedCategory === "All" && !searchQuery.trim() && (
-        <article className="overflow-hidden rounded-3xl border border-[#E3EDF5] bg-white shadow-sm lg:grid lg:grid-cols-12">
-          <Link
-            href={`/blog/${featuredPost.slug}`}
-            className="relative block aspect-video w-full overflow-hidden bg-[#E8F4FD] lg:col-span-6 lg:aspect-auto lg:min-h-[320px]"
-          >
-            <Image
-              src={featuredPost.image}
-              alt={featuredPost.imageAlt}
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover transition-transform duration-300 hover:scale-[1.02]"
-            />
-          </Link>
-          <div className="flex flex-col justify-center p-6 sm:p-8 lg:col-span-6 lg:p-10">
-            <div className="flex flex-wrap items-center gap-3 text-xs">
-              <span className="rounded-full bg-[#0A6EBD] px-3 py-1 font-semibold text-white">
-                Featured Article
-              </span>
-              <span className="rounded-full bg-[#E8F4FD] px-3 py-1 font-semibold text-[#0A6EBD]">
-                {featuredPost.category}
-              </span>
-              <span className="inline-flex items-center gap-1 text-[#536273]">
-                <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                {featuredPost.readingTime}
-              </span>
-            </div>
-
-            <h2 className="mt-4 font-[family-name:var(--font-poppins)] text-2xl font-bold leading-snug text-[#12304A] sm:text-3xl">
-              <Link
-                href={`/blog/${featuredPost.slug}`}
-                className="transition-colors hover:text-[#0A6EBD]"
-              >
-                {featuredPost.title}
-              </Link>
-            </h2>
-
-            <p className="mt-3 text-sm leading-relaxed text-[#536273] sm:text-base">
-              {featuredPost.excerpt}
-            </p>
-
-            <div className="mt-6">
-              <Link
-                href={`/blog/${featuredPost.slug}`}
-                className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[#0A6EBD] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#085A9C]"
-              >
-                <span>Read Full Article</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-        </article>
-      )}
-
       {/* Search & Category Filters */}
       <div className="space-y-5">
         <div className="mx-auto max-w-md">

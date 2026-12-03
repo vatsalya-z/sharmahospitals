@@ -103,10 +103,12 @@ export default async function ServiceDetailPage({
               <ServiceContent service={service} />
             </div>
             <div className="lg:col-span-4">
-              <StickyEnquiryForm
-                serviceName={service.title}
-                serviceSlug={service.slug}
-              />
+              <div className="lg:sticky lg:top-[100px] lg:self-start">
+                <StickyEnquiryForm
+                  serviceName={service.title}
+                  serviceSlug={service.slug}
+                />
+              </div>
             </div>
           </div>
         </div>

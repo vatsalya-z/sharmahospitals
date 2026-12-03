@@ -69,8 +69,8 @@ export function Hero() {
             <div className="relative mx-auto max-w-xl lg:max-w-none">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border-2 border-white/30 bg-white shadow-xl">
                 <Image
-                  src="/images/hospital/hero-maternity-childcare.jpg"
-                  alt="Compassionate maternity and pediatric consultation for Indian mothers and children"
+                  src="/images/hospital/hero-maternity-pediatric-care.jpg"
+                  alt="Compassionate maternity, women's healthcare, and pediatric consultation at Sharma Children And Maternity Hospital"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"

@@ -20,8 +20,8 @@ export function FinalCTA({
   return (
     <section className="relative flex min-h-[360px] items-center overflow-hidden py-14 text-white sm:min-h-[420px] sm:py-16 lg:min-h-[480px] lg:py-20">
       <Image
-        src="/images/hospital/cta-family-care.jpg"
-        alt="Indian family in a calm healthcare consultation lounge"
+        src="/images/hospital/cta-family-care-hospital.jpg"
+        alt="Indian family in a calm maternity and child healthcare lounge at Sharma Children And Maternity Hospital"
         fill
         sizes="100vw"
         className="object-cover object-[center_25%]"
@@ -40,46 +40,46 @@ export function FinalCTA({
           {subtitle}
         </p>
 
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <div className="mx-auto mt-8 grid max-w-4xl grid-cols-2 gap-3 lg:grid-cols-4">
           <a
             href={hospitalInfo.phone.href}
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#0A6EBD] shadow-sm transition-all hover:bg-[#E8F4FD] active:scale-[0.99] sm:px-6"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-white px-4 py-3 text-sm font-semibold text-[#0A6EBD] shadow-sm transition-all hover:bg-[#E8F4FD] active:scale-[0.99]"
           >
-            <Phone className="h-4 w-4" aria-hidden="true" />
+            <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Call Now</span>
           </a>
           <a
             href={hospitalInfo.maps.directionsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/40 bg-white/15 px-5 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-all hover:bg-white/25 active:scale-[0.99] sm:px-6"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-white/40 bg-white/15 px-4 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-all hover:bg-white/25 active:scale-[0.99]"
           >
-            <MapPin className="h-4 w-4" aria-hidden="true" />
+            <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Get Directions</span>
           </a>
           <Link
             href="/contact#appointment-form"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#0A6EBD] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#085A9C] active:scale-[0.99] sm:px-6"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-[#0A6EBD] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#085A9C] active:scale-[0.99]"
           >
-            <CalendarCheck className="h-4 w-4" aria-hidden="true" />
-            <span>Book an Appointment</span>
+            <CalendarCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>Book Appointment</span>
           </Link>
           {hospitalInfo.whatsapp.enabled && hospitalInfo.whatsapp.href ? (
             <a
               href={hospitalInfo.whatsapp.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1ebe5d] active:scale-[0.99] sm:px-6"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1ebe5d] active:scale-[0.99]"
             >
-              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <FaWhatsapp className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>WhatsApp</span>
             </a>
           ) : (
             <Link
               href="/contact#appointment-form"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1ebe5d] active:scale-[0.99] sm:px-6"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-transparent bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1ebe5d] active:scale-[0.99]"
             >
-              <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
+              <FaWhatsapp className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>WhatsApp</span>
             </Link>
           )}

@@ -35,8 +35,8 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
         title="We're Here to Help You"
         description="Get in touch with Sharma Children And Maternity Hospital for enquiries, directions and appointment assistance."
         breadcrumb={[{ name: "Contact Us", path: "/contact" }]}
-        image="/images/blogs/womens-health-concerns.jpg"
-        imageAlt="Doctor consulting warmly with a patient at Sharma Children And Maternity Hospital"
+        image="/images/hospital/hero-contact-reception.jpg"
+        imageAlt="Hospital reception coordinator assisting a family with appointment booking at Sharma Children And Maternity Hospital"
         primaryButtonText="Send Appointment Enquiry"
         primaryButtonLink="#appointment-form"
         secondaryButtonText={`Call ${hospitalInfo.phone.display}`}

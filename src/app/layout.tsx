@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import { StickyBottomBar } from "@/components/layout/StickyBottomBar";
 import { DesktopFloatingWidget } from "@/components/layout/DesktopFloatingWidget";
 import { ScrollUI } from "@/components/common/ScrollUI";
+import { BookingPopupModal } from "@/components/common/BookingPopupModal";
 import { hospitalInfo } from "@/data/hospital";
 import { getHospitalJsonLd, getWebsiteJsonLd } from "@/lib/seo";
 
@@ -86,6 +87,7 @@ export default function RootLayout({
         <Footer />
         <StickyBottomBar />
         <DesktopFloatingWidget />
+        <BookingPopupModal />
         <ScrollUI />
 
         <script

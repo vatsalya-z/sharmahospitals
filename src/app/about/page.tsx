@@ -59,8 +59,8 @@ export default function AboutPage() {
         title="About Sharma Children And Maternity Hospital"
         description="Learn more about our commitment to compassionate maternity, women's healthcare and pediatric care."
         breadcrumb={[{ name: "About Us", path: "/about" }]}
-        image="/images/blogs/antenatal-checkups.jpg"
-        imageAlt="Obstetrician consulting with an expecting mother at Sharma Children And Maternity Hospital"
+        image="/images/hospital/hero-about-hospital.jpg"
+        imageAlt="Doctor and nurse warmly welcoming an expecting mother and child at Sharma Children And Maternity Hospital"
       />
 
       {/* 2. Hospital Introduction */}

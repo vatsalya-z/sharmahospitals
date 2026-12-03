@@ -38,8 +38,8 @@ export default function BlogPage() {
         title="Healthcare Insights & Wellness Articles"
         description="Explore informative articles about pregnancy care, women's health, newborn care and children's wellness."
         breadcrumb={[{ name: "Blog", path: "/blog" }]}
-        image="/images/blogs/newborn-baby-care.jpg"
-        imageAlt="Mother gently cradling her newborn baby in a clean maternity room"
+        image="/images/hospital/hero-blog-education.jpg"
+        imageAlt="Expecting mother and parent reviewing maternal and child health guidance at Sharma Children And Maternity Hospital"
       />
 
       <section className="bg-white py-12 sm:py-16">

@@ -34,8 +34,8 @@ export function AboutSection() {
             <Reveal direction="left" className="lg:col-span-5">
               <div className="card-img-wrap relative aspect-[4/3] w-full rounded-2xl border border-[#E3EDF5] bg-[#E8F4FD] shadow-xs">
                 <Image
-                  src="/images/hospital/patient-focused-care.jpg"
-                  alt="Indian mother with her children during a warm consultation at Sharma Children And Maternity Hospital"
+                  src="/images/gallery/hospital-reception-waiting-area.png"
+                  alt="Reception desk and patient waiting area at Sharma Children And Maternity Hospital"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className="object-cover"

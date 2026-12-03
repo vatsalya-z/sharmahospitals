@@ -7,19 +7,19 @@ export const galleryItems: GalleryItem[] = [
     category: "Hospital Exterior",
     caption:
       "Main entrance and hospital signboard at Sharma Children And Maternity Hospital, Badnera Road, Rajapeth, Amravati.",
-    src: "/images/gallery/images (3).jpg",
+    src: "/images/gallery/hospital-main-exterior-signboard.png",
     alt: "Sharma Children And Maternity Hospital main entrance and signboard in Rajapeth, Amravati",
-    sourceNote: "Authentic hospital exterior photograph",
+    sourceNote: "Hospital exterior photograph",
   },
   {
-    id: "reception-waiting-area",
-    title: "Reception & Patient Waiting Area",
+    id: "modern-waiting-lounge",
+    title: "Modern Hospital Waiting Lounge",
     category: "Hospital Interior",
     caption:
-      "Welcoming reception desk and patient seating area for mothers, families, and children.",
-    src: "/images/gallery/images (5).jpg",
-    alt: "Reception desk and patient seating area inside Sharma Children And Maternity Hospital",
-    sourceNote: "Authentic hospital reception photograph",
+      "Bright, spacious indoor waiting lounge and pharmacy counter for visiting patients and families.",
+    src: "/images/gallery/modern-hospital-waiting-lounge.png",
+    alt: "Bright modern waiting lounge and pharmacy area inside Sharma Children And Maternity Hospital",
+    sourceNote: "Hospital interior photograph",
   },
   {
     id: "maternity-ward-beds",
@@ -27,19 +27,19 @@ export const galleryItems: GalleryItem[] = [
     category: "Facilities",
     caption:
       "Clean, well-lit inpatient ward with curtained beds designed for maternal comfort and recovery.",
-    src: "/images/gallery/images (7).jpg",
+    src: "/images/gallery/maternity-ward-inpatient-beds.png",
     alt: "Clean inpatient maternity ward with curtained beds at Sharma Children And Maternity Hospital",
-    sourceNote: "Authentic hospital ward photograph",
+    sourceNote: "Hospital ward photograph",
   },
   {
-    id: "waiting-lounge-interior",
-    title: "Hospital Waiting Lounge",
+    id: "reception-waiting-area",
+    title: "Reception & Patient Waiting Area",
     category: "Hospital Interior",
     caption:
-      "Spacious, clean indoor waiting seating area for visiting patients and families.",
-    src: "/images/gallery/images (6).jpg",
-    alt: "Indoor waiting lounge seating at Sharma Children And Maternity Hospital",
-    sourceNote: "Authentic hospital interior photograph",
+      "Welcoming reception desk and patient seating area for mothers, families, and children.",
+    src: "/images/gallery/hospital-reception-waiting-area.png",
+    alt: "Reception desk and patient seating area inside Sharma Children And Maternity Hospital",
+    sourceNote: "Hospital reception photograph",
   },
   {
     id: "maternal-newborn-moment",
@@ -47,29 +47,9 @@ export const galleryItems: GalleryItem[] = [
     category: "Medical Environment",
     caption:
       "Caring maternity and newborn support environment inside the hospital.",
-    src: "/images/gallery/images (2).jpg",
+    src: "/images/gallery/maternal-newborn-care-hospital.png",
     alt: "Happy mother holding her newborn baby inside Sharma Children And Maternity Hospital",
-    sourceNote: "Authentic hospital maternity care photograph",
-  },
-  {
-    id: "hospital-courtyard-view",
-    title: "Hospital Entrance & Courtyard View",
-    category: "Hospital Exterior",
-    caption:
-      "Exterior entrance and courtyard approach at Badnera Road, Opposite Dussehra Maidan, Rajapeth, Amravati.",
-    src: "/images/gallery/images (4).jpg",
-    alt: "Exterior entrance and courtyard of Sharma Children And Maternity Hospital in Amravati",
-    sourceNote: "Authentic hospital exterior photograph",
-  },
-  {
-    id: "clinic-exterior-signage",
-    title: "Clinic Entrance & Waiting Bench",
-    category: "Hospital Exterior",
-    caption:
-      "Exterior clinic entrance with outdoor patient seating and signage.",
-    src: "/images/gallery/images (8).jpg",
-    alt: "Clinic entrance with outdoor waiting bench and signage",
-    sourceNote: "Uploaded hospital gallery photograph",
+    sourceNote: "Hospital maternity care photograph",
   },
   {
     id: "family-pediatric-corridor",
@@ -77,9 +57,19 @@ export const galleryItems: GalleryItem[] = [
     category: "Medical Environment",
     caption:
       "Warm, family-friendly consultation corridor welcoming parents and children.",
-    src: "/images/gallery/images (9).jpg",
+    src: "/images/gallery/family-pediatric-consultation-corridor.png",
     alt: "Family and children in the hospital consultation corridor",
-    sourceNote: "Uploaded hospital gallery photograph",
+    sourceNote: "Hospital consultation corridor photograph",
+  },
+  {
+    id: "hospital-courtyard-view",
+    title: "Hospital Entrance & Courtyard View",
+    category: "Hospital Exterior",
+    caption:
+      "Exterior entrance and courtyard approach at Badnera Road, Opposite Dussehra Maidan, Rajapeth, Amravati.",
+    src: "/images/gallery/hospital-courtyard-entrance-view.png",
+    alt: "Exterior entrance and courtyard of Sharma Children And Maternity Hospital in Amravati",
+    sourceNote: "Hospital exterior photograph",
   },
   {
     id: "hospital-evening-arrival",
@@ -87,8 +77,18 @@ export const galleryItems: GalleryItem[] = [
     category: "Hospital Exterior",
     caption:
       "Mother arriving with her child at the well-lit entrance of Sharma Children And Maternity Hospital.",
-    src: "/images/gallery/Nighttime Hospital Arrival.jpg.jpeg",
+    src: "/images/gallery/hospital-evening-arrival-entrance.png",
     alt: "Mother carrying her child at the entrance of Sharma Children And Maternity Hospital",
-    sourceNote: "Uploaded hospital gallery photograph",
+    sourceNote: "Hospital entrance photograph",
+  },
+  {
+    id: "clinic-exterior-signage",
+    title: "Clinic Storefront & Waiting Bench",
+    category: "Hospital Exterior",
+    caption:
+      "Exterior clinic entrance with outdoor patient seating and signage.",
+    src: "/images/gallery/hospital-clinic-storefront-entrance.png",
+    alt: "Clinic storefront entrance with outdoor waiting bench and signage",
+    sourceNote: "Clinic storefront photograph",
   },
 ];

@@ -63,8 +63,8 @@ export function ServicesHero() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border-2 border-white/30 bg-white shadow-xl">
               <Image
-                src="/images/hospital/hero-maternity-childcare.jpg"
-                alt="Maternity and child healthcare consultation at Sharma Children And Maternity Hospital"
+                src="/images/hospital/hero-services-care.jpg"
+                alt="Obstetrician consulting with an expecting mother in a modern maternity and newborn care suite"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"

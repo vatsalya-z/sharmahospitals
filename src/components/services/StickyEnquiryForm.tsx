@@ -151,7 +151,7 @@ export function StickyEnquiryForm({
   return (
     <aside
       id="service-enquiry-form"
-      className="form-card scroll-mt-24 p-6 sm:p-7 lg:sticky lg:top-[100px] lg:self-start"
+      className="form-card scroll-mt-24 p-6 sm:p-7"
     >
       <div className="form-blob" aria-hidden="true" />
       <h2 className="relative text-center font-[family-name:var(--font-poppins)] text-xl font-bold text-[#12304A] lg:text-left">
