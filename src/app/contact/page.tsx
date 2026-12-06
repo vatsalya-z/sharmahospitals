@@ -86,6 +86,21 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                       <span className="block text-xs text-[#536273]">
                         Landline: {hospitalInfo.phone.landlineDisplay}
                       </span>
+                      <span className="block text-xs text-[#536273]">
+                        WhatsApp:{" "}
+                        {hospitalInfo.whatsapp.href ? (
+                          <a
+                            href={hospitalInfo.whatsapp.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-semibold text-[#128C7E] hover:underline"
+                          >
+                            {hospitalInfo.whatsapp.display}
+                          </a>
+                        ) : (
+                          hospitalInfo.whatsapp.display
+                        )}
+                      </span>
                     </div>
                   </div>
 

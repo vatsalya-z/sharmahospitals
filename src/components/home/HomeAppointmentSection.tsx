@@ -97,7 +97,7 @@ export function HomeAppointmentSection() {
                           rel="noopener noreferrer"
                           className="mt-1 inline-flex items-center gap-1.5 font-semibold text-[#0A6EBD] hover:underline"
                         >
-                          <span>Chat on WhatsApp</span>
+                          <span>Chat on WhatsApp ({hospitalInfo.whatsapp.display})</span>
                           <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                         </a>
                       ) : (

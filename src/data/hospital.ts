@@ -1,6 +1,8 @@
 import type { DoctorProfile } from "@/types";
 
-const rawWhatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") ?? "";
+const rawWhatsapp = (
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "917620313026"
+).replace(/\D/g, "");
 
 export const hospitalInfo = {
   name: "Sharma Children And Maternity Hospital",
@@ -25,9 +27,10 @@ export const hospitalInfo = {
     raw: "+917212565747",
   },
   whatsapp: {
-    // Only activated when NEXT_PUBLIC_WHATSAPP_NUMBER is configured with a verified WhatsApp-enabled mobile number
+    // Verified hospital WhatsApp mobile number
     enabled: rawWhatsapp.length >= 10,
     number: rawWhatsapp,
+    display: "+91 76203 13026",
     href:
       rawWhatsapp.length >= 10
         ? `https://wa.me/${rawWhatsapp}?text=${encodeURIComponent(

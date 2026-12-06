@@ -6,6 +6,7 @@ import {
   LuClock as Clock,
   LuExternalLink as ExternalLink,
 } from "react-icons/lu";
+import { FaWhatsapp } from "react-icons/fa6";
 import { hospitalInfo } from "@/data/hospital";
 
 export function Footer() {
@@ -124,6 +125,19 @@ export function Footer() {
                   {hospitalInfo.phone.display}
                 </a>
               </p>
+              {hospitalInfo.whatsapp.href && (
+                <p className="flex items-center gap-2.5">
+                  <FaWhatsapp className="h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
+                  <a
+                    href={hospitalInfo.whatsapp.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-white hover:underline"
+                  >
+                    {hospitalInfo.whatsapp.display}
+                  </a>
+                </p>
+              )}
               <p className="flex items-start gap-2.5">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#E8F4FD]" aria-hidden="true" />
                 <span>
