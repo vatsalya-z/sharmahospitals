@@ -21,7 +21,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Maternity",
     seoTitle: "Maternity Care in Amravati | Sharma Children And Maternity Hospital",
     seoDescription:
-      "Dedicated maternity care in Rajapeth, Amravati offering antenatal checkups, pregnancy guidance, and postnatal maternal support. Call +91 72125 65747.",
+      "Dedicated maternity care in Rajapeth, Amravati offering antenatal checkups, pregnancy guidance, and postnatal maternal support. Call +91 76203 13026.",
     seoKeywords: [
       "Maternity Hospital in Amravati",
       "Maternity Care in Amravati",
@@ -80,7 +80,7 @@ export const medicalServices: ServiceItem[] = [
         id: "mat-faq-4",
         question: "How can I enquire about maternity services?",
         answer:
-          "You can call +91 72125 65747 or submit your details through the enquiry form on this page to confirm OPD timings.",
+          "You can call +91 76203 13026 or submit your details through the enquiry form on this page to confirm OPD timings.",
       },
     ],
   },
@@ -104,7 +104,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Maternity",
     seoTitle: "Obstetrician in Amravati | Obstetrics Care at Sharma Hospital",
     seoDescription:
-      "Consult an experienced obstetrician in Rajapeth, Amravati for antenatal monitoring, pregnancy follow-ups, and maternal care. Call +91 72125 65747.",
+      "Consult an experienced obstetrician in Rajapeth, Amravati for antenatal monitoring, pregnancy follow-ups, and maternal care. Call +91 76203 13026.",
     seoKeywords: [
       "Obstetrician in Amravati",
       "Obstetrics Consultation in Amravati",
@@ -152,7 +152,7 @@ export const medicalServices: ServiceItem[] = [
         id: "obs-faq-3",
         question: "How can I confirm obstetric OPD timings?",
         answer:
-          "Listed hours are Monday to Sunday, 10:00 AM – 2:00 PM. Please call +91 72125 65747 beforehand to confirm doctor availability.",
+          "Listed hours are Monday to Sunday, 10:00 AM – 2:00 PM. Please call +91 76203 13026 beforehand to confirm doctor availability.",
       },
     ],
   },
@@ -176,7 +176,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Gynecology",
     seoTitle: "Gynecologist in Amravati | Gynecology Care at Sharma Hospital",
     seoDescription:
-      "Consult a gynecologist in Rajapeth, Amravati for menstrual health, PCOS/PCOD guidance, and women's wellness. Call +91 72125 65747.",
+      "Consult a gynecologist in Rajapeth, Amravati for menstrual health, PCOS/PCOD guidance, and women's wellness. Call +91 76203 13026.",
     seoKeywords: [
       "Gynecologist in Amravati",
       "Gynecology Consultation in Amravati",
@@ -224,7 +224,7 @@ export const medicalServices: ServiceItem[] = [
         id: "gyn-faq-3",
         question: "How can I book a gynecology consultation?",
         answer:
-          "Call +91 72125 65747 or submit your enquiry using the consultation form on this page.",
+          "Call +91 76203 13026 or submit your enquiry using the consultation form on this page.",
       },
     ],
   },
@@ -248,7 +248,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Maternity",
     seoTitle: "Pregnancy Consultation in Amravati | Sharma Children And Maternity Hospital",
     seoDescription:
-      "Schedule a pregnancy consultation in Rajapeth, Amravati for trimester monitoring, antenatal guidance, and maternal wellness. Call +91 72125 65747.",
+      "Schedule a pregnancy consultation in Rajapeth, Amravati for trimester monitoring, antenatal guidance, and maternal wellness. Call +91 76203 13026.",
     seoKeywords: [
       "Pregnancy Consultation in Amravati",
       "Antenatal Checkup Amravati",
@@ -296,7 +296,7 @@ export const medicalServices: ServiceItem[] = [
         id: "preg-faq-3",
         question: "How do I enquire about pregnancy consultation slots?",
         answer:
-          "Call +91 72125 65747 or fill out the enquiry form on this page with your preferred date.",
+          "Call +91 76203 13026 or fill out the enquiry form on this page with your preferred date.",
       },
     ],
   },
@@ -320,7 +320,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Gynecology",
     seoTitle: "Women's Healthcare in Amravati | Sharma Children And Maternity Hospital",
     seoDescription:
-      "Trusted women's healthcare in Rajapeth, Amravati for preventive checkups, hormonal health, and maternal wellness. Call +91 72125 65747.",
+      "Trusted women's healthcare in Rajapeth, Amravati for preventive checkups, hormonal health, and maternal wellness. Call +91 76203 13026.",
     seoKeywords: [
       "Women's Healthcare in Amravati",
       "Women's Health Consultation in Amravati",
@@ -361,7 +361,7 @@ export const medicalServices: ServiceItem[] = [
         id: "wh-faq-2",
         question: "Do I need an appointment before visiting?",
         answer:
-          "Calling +91 72125 65747 beforehand is recommended to confirm OPD consultation timings and doctor availability.",
+          "Calling +91 76203 13026 beforehand is recommended to confirm OPD consultation timings and doctor availability.",
       },
     ],
   },
@@ -385,7 +385,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Pediatrics",
     seoTitle: "Pediatric Care in Amravati | Children's Hospital in Amravati",
     seoDescription:
-      "Gentle pediatric care in Rajapeth, Amravati for infants, toddlers, and children—covering fevers, growth checks, and child wellness. Call +91 72125 65747.",
+      "Gentle pediatric care in Rajapeth, Amravati for infants, toddlers, and children—covering fevers, growth checks, and child wellness. Call +91 76203 13026.",
     seoKeywords: [
       "Pediatric Care in Amravati",
       "Children's Healthcare in Amravati",
@@ -433,7 +433,7 @@ export const medicalServices: ServiceItem[] = [
         id: "ped-faq-3",
         question: "How can parents enquire about pediatric consultation?",
         answer:
-          "Call +91 72125 65747 or submit your enquiry via the consultation form on this page.",
+          "Call +91 76203 13026 or submit your enquiry via the consultation form on this page.",
       },
     ],
   },
@@ -457,7 +457,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Pediatrics",
     seoTitle: "Child Health Consultation in Amravati | Sharma Children And Maternity Hospital",
     seoDescription:
-      "Schedule a child health consultation in Rajapeth, Amravati for growth monitoring, vaccination awareness, and preventive child care. Call +91 72125 65747.",
+      "Schedule a child health consultation in Rajapeth, Amravati for growth monitoring, vaccination awareness, and preventive child care. Call +91 76203 13026.",
     seoKeywords: [
       "Child Healthcare in Amravati",
       "Child Health Consultation Amravati",
@@ -498,7 +498,7 @@ export const medicalServices: ServiceItem[] = [
         id: "chc-faq-2",
         question: "How do I confirm child consultation timings in Amravati?",
         answer:
-          "Please call +91 72125 65747 to confirm current OPD hours before visiting.",
+          "Please call +91 76203 13026 to confirm current OPD hours before visiting.",
       },
     ],
   },
@@ -522,7 +522,7 @@ export const medicalServices: ServiceItem[] = [
     category: "Pediatrics",
     seoTitle: "Newborn Care in Amravati | Sharma Children And Maternity Hospital",
     seoDescription:
-      "Supportive newborn care and infant follow-up consultations in Rajapeth, Amravati for new parents. Call +91 72125 65747.",
+      "Supportive newborn care and infant follow-up consultations in Rajapeth, Amravati for new parents. Call +91 76203 13026.",
     seoKeywords: [
       "Newborn Care in Amravati",
       "Newborn Healthcare Guidance in Amravati",
@@ -562,7 +562,7 @@ export const medicalServices: ServiceItem[] = [
         id: "nb-faq-2",
         question: "How can parents enquire about newborn care consultations?",
         answer:
-          "Call +91 72125 65747 or send an enquiry through the form on this page.",
+          "Call +91 76203 13026 or send an enquiry through the form on this page.",
       },
     ],
   },

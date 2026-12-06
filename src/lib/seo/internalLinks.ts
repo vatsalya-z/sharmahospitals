@@ -24,7 +24,7 @@ export const relatedPagesMap: Record<string, InternalLinkTarget[]> = {
     {
       title: "Book a Consultation",
       description:
-        "Call +91 72125 65747 or send an online enquiry to confirm OPD timings.",
+        "Call +91 76203 13026 or send an online enquiry to confirm OPD timings.",
       href: "/contact#appointment-form",
       ctaLabel: "Contact Us",
     },

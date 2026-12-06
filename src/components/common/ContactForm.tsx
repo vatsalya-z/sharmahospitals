@@ -122,7 +122,7 @@ export function ContactForm({
     setServerStatus({
       type: "error",
       message:
-        "WhatsApp redirect requires a verified hospital WhatsApp mobile number (NEXT_PUBLIC_WHATSAPP_NUMBER in .env.local). Please configure it or call +91 72125 65747 directly for immediate assistance.",
+        "WhatsApp redirect requires a verified hospital WhatsApp mobile number (NEXT_PUBLIC_WHATSAPP_NUMBER in .env.local). Please configure it or call +91 76203 13026 directly for immediate assistance.",
     });
   };
 

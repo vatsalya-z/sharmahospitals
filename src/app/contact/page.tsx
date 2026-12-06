@@ -17,7 +17,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata = buildPageMetadata({
   title: "Contact Us & Appointments | Sharma Children And Maternity Hospital, Amravati",
   description:
-    "Contact Sharma Children And Maternity Hospital at Badnera Road, Opposite Dussehra Maidan, Rajapeth, Amravati. Call +91 72125 65747 or send an appointment enquiry.",
+    "Contact Sharma Children And Maternity Hospital at Badnera Road, Opposite Dussehra Maidan, Rajapeth, Amravati. Call +91 76203 13026 or send an appointment enquiry.",
   path: "/contact",
 });
 

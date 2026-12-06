@@ -30,7 +30,7 @@ const reasons = [
   {
     title: "Accessible Communication",
     description:
-      "Direct telephone enquiry desk (+91 72125 65747) to confirm OPD timings and consultation details.",
+      "Direct telephone enquiry desk (+91 76203 13026) to confirm OPD timings and consultation details.",
     icon: MessageSquareHeart,
   },
   {

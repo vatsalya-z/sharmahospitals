@@ -11,13 +11,13 @@ export const homeFaqs: FAQItem[] = [
     id: "home-contact",
     question: "How can I contact the hospital?",
     answer:
-      "You can call the hospital directly at +91 72125 65747 (0721-2565747) or submit an enquiry through our online Contact Us form.",
+      "You can call the hospital directly at +91 76203 13026 (0721-2565747) or submit an enquiry through our online Contact Us form.",
   },
   {
     id: "home-appointment",
     question: "How can I enquire about an appointment?",
     answer:
-      "To enquire about an appointment or consultation slot, please call +91 72125 65747 or fill out the appointment enquiry form on our Contact page with your preferred date and contact details.",
+      "To enquire about an appointment or consultation slot, please call +91 76203 13026 or fill out the appointment enquiry form on our Contact page with your preferred date and contact details.",
   },
   {
     id: "home-specialties",
@@ -29,7 +29,7 @@ export const homeFaqs: FAQItem[] = [
     id: "home-timings",
     question: "How can I confirm consultation timings?",
     answer:
-      "Listed OPD hours are generally Monday to Sunday, 10:00 AM – 2:00 PM, subject to doctor availability. We recommend calling +91 72125 65747 before your visit to confirm current consultation timings.",
+      "Listed OPD hours are generally Monday to Sunday, 10:00 AM – 2:00 PM, subject to doctor availability. We recommend calling +91 76203 13026 before your visit to confirm current consultation timings.",
   },
 ];
 
@@ -62,7 +62,7 @@ export const aboutFaqs: FAQItem[] = [
     id: "about-confirm",
     question: "Should I call ahead before visiting for a specific doctor's consultation?",
     answer:
-      "Yes. Because OPD schedules can vary, calling +91 72125 65747 beforehand helps confirm doctor availability and minimizes waiting time.",
+      "Yes. Because OPD schedules can vary, calling +91 76203 13026 beforehand helps confirm doctor availability and minimizes waiting time.",
   },
 ];
 
@@ -89,7 +89,7 @@ export const blogFaqs: FAQItem[] = [
     id: "blog-consult",
     question: "How can I discuss a topic from these articles with a doctor?",
     answer:
-      "You can call +91 72125 65747 or send an appointment enquiry via our Contact page to schedule a consultation at our Rajapeth, Amravati hospital.",
+      "You can call +91 76203 13026 or send an appointment enquiry via our Contact page to schedule a consultation at our Rajapeth, Amravati hospital.",
   },
 ];
 
@@ -104,7 +104,7 @@ export const galleryFaqs: FAQItem[] = [
     id: "gallery-visit",
     question: "Can families visit the hospital in person to enquire about facilities?",
     answer:
-      "Yes. You are welcome to visit our hospital at Badnera Road, Opposite Dussehra Maidan, Behind SBI Bank, Nawathe Plot, Rajapeth, Amravati, or call +91 72125 65747 beforehand.",
+      "Yes. You are welcome to visit our hospital at Badnera Road, Opposite Dussehra Maidan, Behind SBI Bank, Nawathe Plot, Rajapeth, Amravati, or call +91 76203 13026 beforehand.",
   },
   {
     id: "gallery-updates",
@@ -125,13 +125,13 @@ export const contactFaqs: FAQItem[] = [
     id: "contact-reach",
     question: "How can I reach the hospital?",
     answer:
-      "You can reach Sharma Children And Maternity Hospital by calling +91 72125 65747, using the online enquiry form on this page, or visiting us directly in Rajapeth, Amravati.",
+      "You can reach Sharma Children And Maternity Hospital by calling +91 76203 13026, using the online enquiry form on this page, or visiting us directly in Rajapeth, Amravati.",
   },
   {
     id: "contact-phone",
     question: "What is the hospital's contact number?",
     answer:
-      "The verified hospital telephone number is +91 72125 65747 (landline: 0721-2565747).",
+      "The verified hospital telephone number is +91 76203 13026 (landline: 0721-2565747).",
   },
   {
     id: "contact-address",
@@ -143,12 +143,12 @@ export const contactFaqs: FAQItem[] = [
     id: "contact-enquiry",
     question: "How can I enquire about consultation?",
     answer:
-      "Submit your name, mobile number, enquiry type, and preferred date using the contact form on this page, or call +91 72125 65747 to speak with the hospital desk.",
+      "Submit your name, mobile number, enquiry type, and preferred date using the contact form on this page, or call +91 76203 13026 to speak with the hospital desk.",
   },
   {
     id: "contact-opd",
     question: "How can I confirm OPD timings?",
     answer:
-      "While standard listed hours are Monday to Sunday, 10:00 AM – 2:00 PM, we advise calling +91 72125 65747 prior to your visit to confirm exact OPD consultation timings.",
+      "While standard listed hours are Monday to Sunday, 10:00 AM – 2:00 PM, we advise calling +91 76203 13026 prior to your visit to confirm exact OPD consultation timings.",
   },
 ];

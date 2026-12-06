@@ -59,7 +59,7 @@ export const doctorsFaqs: FAQItem[] = [
     id: "doc-faq-1",
     question: "How can I book an appointment with a doctor?",
     answer:
-      "You can enquire about an appointment by calling +91 72125 65747 or submitting your details through our Contact & Appointment form on the Contact page.",
+      "You can enquire about an appointment by calling +91 76203 13026 or submitting your details through our Contact & Appointment form on the Contact page.",
   },
   {
     id: "doc-faq-2",
@@ -77,13 +77,13 @@ export const doctorsFaqs: FAQItem[] = [
     id: "doc-faq-4",
     question: "How can I contact the hospital?",
     answer:
-      "You can call the hospital directly at +91 72125 65747 (0721-2565747) or send an appointment enquiry via our online Contact page.",
+      "You can call the hospital directly at +91 76203 13026 (0721-2565747) or send an appointment enquiry via our online Contact page.",
   },
   {
     id: "doc-faq-5",
     question: "How can I confirm doctor consultation timings?",
     answer:
-      "Listed OPD hours are generally Monday to Sunday, 10:00 AM – 2:00 PM, subject to doctor availability. Please call +91 72125 65747 before visiting to confirm current consultation timings.",
+      "Listed OPD hours are generally Monday to Sunday, 10:00 AM – 2:00 PM, subject to doctor availability. Please call +91 76203 13026 before visiting to confirm current consultation timings.",
   },
   {
     id: "doc-faq-6",

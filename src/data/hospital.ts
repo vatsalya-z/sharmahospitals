@@ -21,10 +21,10 @@ export const hospitalInfo = {
     full: "Badnera Road, Opposite Dussehra Maidan, Behind SBI Bank, Nawathe Plot, Rajapeth, Amravati, Maharashtra – 444605, India",
   },
   phone: {
-    display: "+91 72125 65747",
+    display: "+91 76203 13026",
     landlineDisplay: "0721-2565747",
-    href: "tel:+917212565747",
-    raw: "+917212565747",
+    href: "tel:+917620313026",
+    raw: "+917620313026",
   },
   whatsapp: {
     // Verified hospital WhatsApp mobile number
@@ -40,7 +40,7 @@ export const hospitalInfo = {
   },
   timings: {
     listed: "Monday – Sunday: 10:00 AM – 2:00 PM",
-    note: "OPD consultation hours are subject to doctor availability. Please call +91 72125 65747 to confirm timings before visiting.",
+    note: "OPD consultation hours are subject to doctor availability. Please call +91 76203 13026 to confirm timings before visiting.",
   },
   maps: {
     directionsUrl:
@@ -81,7 +81,7 @@ export const associatedDoctors: DoctorProfile[] = [
       "PCOS/PCOD & Menstrual Health",
     ],
     consultationNote:
-      "Call +91 72125 65747 to confirm OPD consultation timings.",
+      "Call +91 76203 13026 to confirm OPD consultation timings.",
   },
   {
     name: "Dr. Atharvashree Sharma",
@@ -98,6 +98,6 @@ export const associatedDoctors: DoctorProfile[] = [
       "Patient Follow-Up Support",
     ],
     consultationNote:
-      "Call +91 72125 65747 to confirm OPD schedule before visiting.",
+      "Call +91 76203 13026 to confirm OPD schedule before visiting.",
   },
 ];

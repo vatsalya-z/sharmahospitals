@@ -222,7 +222,7 @@ export const keywordMap: PageKeywordConfig[] = [
     ],
     searchIntent: "Transactional / Local",
     semanticEntities: [
-      "+91 72125 65747",
+      "+91 76203 13026",
       "Badnera Road",
       "Opposite Dussehra Maidan",
       "Nawathe Plot",

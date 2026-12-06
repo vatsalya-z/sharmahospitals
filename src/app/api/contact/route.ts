@@ -38,7 +38,7 @@ export async function POST(request: Request) {
         {
           ok: false,
           message:
-            "Too many requests received. Please wait a minute or call +91 72125 65747 directly.",
+            "Too many requests received. Please wait a minute or call +91 76203 13026 directly.",
         },
         { status: 429 }
       );
@@ -125,7 +125,7 @@ export async function POST(request: Request) {
           {
             ok: false,
             message:
-              "We could not deliver your enquiry right now. Please call +91 72125 65747 directly.",
+              "We could not deliver your enquiry right now. Please call +91 76203 13026 directly.",
           },
           { status: 502 }
         );
@@ -165,7 +165,7 @@ export async function POST(request: Request) {
           {
             ok: false,
             message:
-              "Unable to send enquiry email at the moment. Please call +91 72125 65747 directly.",
+              "Unable to send enquiry email at the moment. Please call +91 76203 13026 directly.",
           },
           { status: 502 }
         );
@@ -186,7 +186,7 @@ export async function POST(request: Request) {
         ok: false,
         configured: false,
         message:
-          "Online form delivery is not yet configured on the server. Please call +91 72125 65747 directly so our desk can assist you immediately.",
+          "Online form delivery is not yet configured on the server. Please call +91 76203 13026 directly so our desk can assist you immediately.",
       },
       { status: 503 }
     );
@@ -195,7 +195,7 @@ export async function POST(request: Request) {
       {
         ok: false,
         message:
-          "An unexpected error occurred while processing your enquiry. Please call +91 72125 65747.",
+          "An unexpected error occurred while processing your enquiry. Please call +91 76203 13026.",
       },
       { status: 500 }
     );

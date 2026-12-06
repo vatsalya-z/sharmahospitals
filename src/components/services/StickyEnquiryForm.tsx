@@ -144,7 +144,7 @@ export function StickyEnquiryForm({
       type: "error",
       message:
         serverMsg ||
-        "Online enquiry delivery is not yet configured on the server. Please call +91 72125 65747 directly so our desk can assist you.",
+        "Online enquiry delivery is not yet configured on the server. Please call +91 76203 13026 directly so our desk can assist you.",
     });
   };
 
