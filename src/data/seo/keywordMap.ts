@@ -90,7 +90,7 @@ export const keywordMap: PageKeywordConfig[] = [
       "Gynecologist in Amravati",
       "Obstetrician in Amravati",
       "Dr. Pranjal Rajesh Sharma",
-      "Dr. Atharvashree Sharma",
+      "Dr. Rajesh Sharma",
     ],
     longTailKeywords: [
       "doctors in Sharma Maternity and Children Hospital Rajapeth Amravati",
@@ -104,7 +104,7 @@ export const keywordMap: PageKeywordConfig[] = [
     searchIntent: "Commercial Investigation",
     semanticEntities: [
       "Dr. Pranjal Rajesh Sharma",
-      "Dr. Atharvashree Sharma",
+      "Dr. Rajesh Sharma",
       "Obstetrics",
       "Gynecology",
       "Pediatrics",

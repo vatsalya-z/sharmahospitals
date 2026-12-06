@@ -12,15 +12,17 @@ export const metadata = buildPageMetadata({
   title:
     "Doctors in Amravati | Sharma Children And Maternity Hospital",
   description:
-    "Meet the doctors associated with Sharma Children And Maternity Hospital in Rajapeth, Amravati, including Dr. Pranjal Rajesh Sharma (Obstetrician & Gynecologist) and Dr. Atharvashree Sharma.",
+    "Meet the doctors associated with Sharma Children And Maternity Hospital in Rajapeth, Amravati, including Dr. Pranjal Rajesh Sharma (Obstetrician & Gynecologist) and Dr. Rajesh Sharma (DCH, Paediatrician).",
   path: "/doctors",
   keywords: [
     "Doctors in Amravati",
     "Gynecologist in Amravati",
     "Obstetrician in Amravati",
+    "Paediatrician in Amravati",
     "Maternity Hospital in Amravati",
     "Child Healthcare in Amravati",
     "Dr. Pranjal Rajesh Sharma",
+    "Dr. Rajesh Sharma",
   ],
 });
 

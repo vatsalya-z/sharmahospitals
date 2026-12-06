@@ -27,7 +27,6 @@ export const hospitalInfo = {
     raw: "+917620313026",
   },
   whatsapp: {
-    // Verified hospital WhatsApp mobile number
     enabled: rawWhatsapp.length >= 10,
     number: rawWhatsapp,
     display: "+91 76203 13026",
@@ -84,18 +83,18 @@ export const associatedDoctors: DoctorProfile[] = [
       "Call +91 76203 13026 to confirm OPD consultation timings.",
   },
   {
-    name: "Dr. Atharvashree Sharma",
-    specialty: "General Physician",
-    qualifications: "General Physician",
+    name: "Dr. Rajesh Sharma",
+    specialty: "Paediatrician",
+    qualifications: "DCH",
     registrationNote:
-      "Listed General Physician associated with Sharma Maternity & Children Hospital, Rajapeth, Amravati.",
+      "Consultant Paediatrician at Sharma Children And Maternity Hospital, Rajapeth, Amravati.",
     image: null,
-    bio: "Supports family and general medical consultations at the hospital alongside maternity and child healthcare services.",
+    bio: "Provides dedicated pediatric and newborn healthcare consultations, supporting child growth, immunization, and childhood wellness at the hospital.",
     focusAreas: [
-      "General Health Consultations",
-      "Primary Family Care",
-      "Preventive Health Guidance",
-      "Patient Follow-Up Support",
+      "Newborn & Infant Care",
+      "Child Health Consultations",
+      "Growth & Developmental Monitoring",
+      "Childhood Illness & Wellness Support",
     ],
     consultationNote:
       "Call +91 76203 13026 to confirm OPD schedule before visiting.",
