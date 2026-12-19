@@ -47,12 +47,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   verification: {
-    ...(process.env.GOOGLE_SITE_VERIFICATION
-      ? { google: process.env.GOOGLE_SITE_VERIFICATION }
-      : {}),
-    ...(process.env.BING_SITE_VERIFICATION
-      ? { other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION } }
-      : {}),
+    google: "lpjuixwPpnQ-KHtrAj0xiyFUkt0Gax2L_czc0vMWbtg",
   },
 };
 
@@ -63,7 +58,6 @@ export default function RootLayout({
 }>) {
   const hospitalJsonLd = getHospitalJsonLd();
   const websiteJsonLd = getWebsiteJsonLd();
-  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
 
   return (
     <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
@@ -99,17 +93,15 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
 
-        {gaId && (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
-              strategy="lazyOnload"
-            />
-            <Script id="google-analytics" strategy="lazyOnload">
-              {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${gaId}');`}
-            </Script>
-          </>
-        )}
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-K4JMQV5K"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-manager-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
       </body>
     </html>
   );

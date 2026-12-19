@@ -1,8 +1,6 @@
 import type { DoctorProfile } from "@/types";
 
-const rawWhatsapp = (
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "917620313026"
-).replace(/\D/g, "");
+const rawWhatsapp = "917620313026";
 
 export const hospitalInfo = {
   name: "Sharma Children And Maternity Hospital",
@@ -56,9 +54,7 @@ export const hospitalInfo = {
     "Pediatric Care",
     "Child Healthcare",
   ],
-  siteUrl:
-    process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
-    "https://sharmamaternityhospital.in",
+  siteUrl: "https://sharmamaternityhospital.in",
   // Verified social links can be added here once confirmed by the hospital
   socialLinks: [] as { label: string; href: string }[],
 } as const;
